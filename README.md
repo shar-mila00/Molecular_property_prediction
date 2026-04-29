@@ -25,6 +25,14 @@ It demonstrates how AI / DL can assist in early-stage drug discovery by modeling
 - Matplotlib
 
 
+# requirements.txt
+- torch
+- pandas
+- scikit-learn
+- matplotlib
+- rdkit-pypi
+
+
 # Dataset
 - Delaney dataset (processed)
 - It contains molecular SMILES and solubility values
@@ -32,22 +40,27 @@ It demonstrates how AI / DL can assist in early-stage drug discovery by modeling
 
 # Installation
 
-git clone https://github.com/your-username/molecular-property-prediction.git
-cd molecular-property-prediction
-pip install -r requirements.txt
+- git clone https://github.com/your-username/molecular-property-prediction.git
+- cd molecular-property-prediction
+- pip install -r requirements.txt
+
 
 # Result
 
 - Training Loss Curve : Prediction vs Actual
+
   
 # Sample Output
 - Mean Squared Error (MSE): ~ ( 0.8–1.2 )
+
 
 # Future Improvements
 
 - Use Graph Neural Networks (GNN)
 - Integrate protein features
 - Can use real binding affinity datasets (PDBbind)
+
+
 
 # Author
 Sharmila Dev Nath
